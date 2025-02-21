@@ -18,7 +18,7 @@
 * As a user, I want to collaborate with others on a Board so that we can share Pins in a group.
 * As a user, I want to follow Boards created by other users so that I can stay updated with their new Pins.
 
-* Comments
+** Comments**
 
 * As a user, I want to view all comments on a Pin so that I can see discussions about it.
 * As a user, I want to leave a comment on a Pin so that I can share my thoughts or ask questions.
@@ -32,7 +32,7 @@
 * As a user, I want to see a list of all Pins I have favorited so that I can quickly revisit them.
 * As a user, I want to remove a Pin from my saved list if I no longer want it.
 
-* User Profile & Social Features
+** User Profile & Social Features**
 
 * As a user, I want to view my profile to see all my Pins and Boards.
 * As a user, I want to update my profile details (name, bio, profile picture).
@@ -40,7 +40,7 @@
 * As a user, I want to see my followers and who I am following.
 * As a user, I want to receive notifications when someone follows me, saves my Pin, or comments on my post.
 
-* Feed & Search
+**Feed & Search**
 
 * As a user, I want a personalized homepage feed based on my interests and past activity.
 * As a user, I want a search bar to look up Pins, Boards, and users.
